@@ -2,6 +2,8 @@
 
 Monsieur Philo Wiki est basé sur le cours Youtube suivant.
 https://www.youtube.com/watch?v=bZ3SC6PvAC8
+we have also the help of this basic page for school
+https://pixees.fr/informatiquelycee/n_site/nsi_prem_html_css.html
 
 Project is divided in several phases.
 
